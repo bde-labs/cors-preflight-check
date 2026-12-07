@@ -1,0 +1,9 @@
+request
+method: GET
+url: https://app.example/item
+origin: https://app.example
+credentials: omit
+
+response
+status: 200
+header: Content-Type: text/plain
