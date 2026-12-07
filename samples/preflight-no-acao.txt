@@ -1,0 +1,16 @@
+request
+method: POST
+url: https://api.example/mcp
+origin: https://app.example
+credentials: omit
+header: Content-Type: application/json
+
+preflight
+status: 204
+request-method: POST
+request-headers: content-type
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *
+header: Content-Type: application/json

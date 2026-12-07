@@ -1,0 +1,21 @@
+request
+method: POST
+url: https://api.example/mcp
+origin: https://app.example
+credentials: omit
+header: Content-Type: application/json
+header: MCP-Protocol-Version: 2026-07-28
+header: Mcp-Method: tools/list
+
+preflight
+status: 204
+request-method: POST
+request-headers: content-type,mcp-method,mcp-protocol-version
+header: Access-Control-Allow-Origin: *
+header: Access-Control-Allow-Headers: content-type, mcp-method, mcp-protocol-version
+header: Access-Control-Max-Age: 5
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *
+header: Content-Type: application/json

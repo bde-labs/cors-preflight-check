@@ -1,0 +1,11 @@
+request
+method: GET
+url: https://api.example/item
+origin: https://app.example
+credentials: omit
+header: Range: bytes=0-1
+
+response
+status: 206
+header: Access-Control-Allow-Origin: *
+header: Content-Type: application/octet-stream
