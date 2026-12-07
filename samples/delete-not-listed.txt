@@ -1,0 +1,16 @@
+request
+method: DELETE
+url: https://api.example/item
+origin: https://app.example
+credentials: omit
+
+preflight
+status: 200
+request-method: DELETE
+header: Access-Control-Allow-Origin: *
+header: Access-Control-Allow-Methods: GET, POST
+header: Access-Control-Max-Age: 5
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *

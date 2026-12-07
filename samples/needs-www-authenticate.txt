@@ -1,0 +1,10 @@
+request
+method: GET
+url: https://api.example/item
+origin: https://app.example
+credentials: omit
+
+response
+status: 401
+header: Access-Control-Allow-Origin: *
+header: WWW-Authenticate: Bearer
