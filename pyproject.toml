@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cors-preflight-check"
+version = "0.1.0"
+description = "Report whether a saved cross-origin exchange would pass Fetch CORS checks."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["cors", "fetch", "preflight", "http", "access-control", "headers", "mcp", "browser"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cors-preflight-check"
+Issues = "https://github.com/bde-labs/cors-preflight-check/issues"
+
+[project.scripts]
+cors-preflight-check = "cors_preflight_check.cli:main"
+
+[tool.setuptools]
+packages = ["cors_preflight_check"]

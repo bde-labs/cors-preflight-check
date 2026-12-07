@@ -1,0 +1,11 @@
+request
+method: POST
+url: https://api.example/item
+origin: https://app.example
+credentials: omit
+header: Content-Type: text/plain; charset=utf-8
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *
+header: Content-Type: text/plain

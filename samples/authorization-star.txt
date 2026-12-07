@@ -1,0 +1,20 @@
+request
+method: POST
+url: https://api.example/mcp
+origin: https://app.example
+credentials: omit
+header: Authorization: Bearer a
+header: Content-Type: application/json
+
+preflight
+status: 200
+request-method: POST
+request-headers: authorization,content-type
+header: Access-Control-Allow-Origin: *
+header: Access-Control-Allow-Headers: *
+header: Access-Control-Max-Age: 5
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *
+header: Content-Type: application/json
