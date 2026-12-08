@@ -1,0 +1,19 @@
+request
+method: GET
+url: https://api.example/item
+origin: https://app.example
+credentials: omit
+header: Accept: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+preflight
+status: 200
+request-method: GET
+request-headers: accept
+header: Access-Control-Allow-Origin: *
+header: Access-Control-Allow-Headers: accept
+header: Access-Control-Max-Age: 5
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *
+header: Content-Type: text/plain
