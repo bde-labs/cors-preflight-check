@@ -1,0 +1,10 @@
+request
+method: GET
+url: https://api.example/item
+origin: https://app.example
+credentials: include
+
+response
+status: 200
+header: Access-Control-Allow-Origin: *
+header: Content-Type: text/plain
